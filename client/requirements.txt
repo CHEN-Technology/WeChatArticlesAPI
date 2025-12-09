@@ -1,0 +1,7 @@
+--extra-index-url https://mirrors.ustc.edu.cn/pypi/simple
+
+pillow
+paramiko
+requests
+streamlit
+streamlit-autorefresh

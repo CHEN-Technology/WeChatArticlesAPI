@@ -1,0 +1,10 @@
+{
+  "keyword": "syqzyjyzx",
+  "refresh_endpoint": "http://10.1.10.111:8000/refresh",
+  "fetch_count": 15,
+  "cookie_monitor_enabled": true,
+  "cookie_monitor_schedule": "daily",
+  "cookie_monitor_interval_minutes": 1,
+  "cookie_monitor_daily_hour": 8,
+  "cookie_monitor_daily_minute": 36
+}

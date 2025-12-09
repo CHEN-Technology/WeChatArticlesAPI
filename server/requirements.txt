@@ -1,0 +1,5 @@
+--extra-index-url https://mirrors.ustc.edu.cn/pypi/simple
+
+fastapi
+requests
+uvicorn
